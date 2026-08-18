@@ -1,0 +1,49 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+publish = false
+license = "MIT OR Apache-2.0"
+
+[workspace.lints.rust]
+missing_docs = "deny"
+
+[workspace.dependencies]
+tonic = "0.14"
+futures-util = "0.3"
+tokio = "1"
+tower = { version = "0.5", features = ["util"] }
+hyper-util = "0.1"
+clap = { version = "4", features = ["derive"] }
+axum = "0.8"
+ureq = { version = "3", features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+hex = "0.4"
+anyhow = "1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+zcash_protocol = { version = "0.10", features = ["local-consensus"] }
+zcash_primitives = { version = "0.29", default-features = false, features = ["std"] }
+zcash_keys = { version = "0.15", features = ["sapling", "orchard", "transparent-inputs"] }
+zcash_address = "0.13"
+zcash_transparent = "0.9"
+sapling-crypto = { version = "0.7", default-features = false, features = ["std"] }
+orchard = { version = "0.15", default-features = false, features = ["std"] }
+zcash_note_encryption = "0.4"
+incrementalmerkletree = { version = "0.8", features = ["legacy-api"] }
+shardtree = "0.7"
+zcash_encoding = "0.4"
+zip32 = "0.2"
+bls12_381 = "0.8"
+pasta_curves = "0.5"
+redjubjub = "0.8"
+nonempty = "0.11"
+ff = "0.13"
+rand = "0.8"
+rand_chacha = "0.3"
+blake2b_simd = "1"

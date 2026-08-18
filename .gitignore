@@ -1,0 +1,5 @@
+target/
+
+# Claude & Agents
+.plans
+.scratch
